@@ -38,7 +38,7 @@ export default async function RootLayout({
   params,
 }: LayoutProps<"/[lang]">) {
   return (
-    <html lang={(await params).lang} className="scroll-smooth">
+    <html lang={(await params).lang} className="scroll-smooth" data-scroll-behavior="smooth">
       <Analytics />
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
