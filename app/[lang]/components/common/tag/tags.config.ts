@@ -74,6 +74,26 @@ export const TagMap = {
     color: "#47a248",
     icon: "/tagIcons/mongodb.webp",
   },
+  express: {
+    name: "Express",
+    color: "#000000",
+    icon: "/tagIcons/express.webp",
+  },
+  playwright: {
+    name: "Playwright",
+    color: "#2ead33",
+    icon: "/tagIcons/playwright.webp",
+  },
+  sqlite: {
+    name: "SQLite",
+    color: "#003b57",
+    icon: "/tagIcons/sqlite.webp",
+  },
+  mcp: {
+    name: "MCP",
+    color: "#000000",
+    icon: "/tagIcons/mcp.webp",
+  },
 } as const;
 
 export type TagKey = keyof typeof TagMap;

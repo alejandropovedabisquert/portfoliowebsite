@@ -21,7 +21,8 @@ h1, h2.title{
   -webkit-text-stroke-width: 1px;
   -webkit-text-stroke-color: var(--color-primary);
 }
-h2 span{
+h2 span,
+h3 span{
   position: relative;
   padding: 0 0.24rem;
 }

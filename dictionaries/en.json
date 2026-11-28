@@ -84,8 +84,30 @@
       "title": "Projects",
       "featured": [
         {
+          "title": "Accessibility audits",
+          "inDevelopment": false,
+          "description": "Local tool to audit WCAG accessibility: Playwright and axe-core scans, history, comparisons, PDF reports and AI-assisted manual review.",
+          "image": "/projects/featured/accessibility.webp",
+          "CTAs": [
+            {
+              "icon": "arrowRight",
+              "label": "See case study",
+              "href": "/en/proyectos/accesibilidad",
+              "target": "_self"
+            }
+          ],
+          "stack": [
+            "nextjs",
+            "typescript",
+            "playwright",
+            "express",
+            "sqlite",
+            "docker"
+          ]
+        },
+        {
           "title": "Heart of Fantasy",
-          "inDevelopment": "In Development",
+          "inDevelopment": false,
           "description": "Multilingual website of a survival MMORPG with permadeath and a procedurally generated world.",
           "image": "/projects/featured/heart-of-fantasy.webp",
           "CTAs": [
@@ -320,5 +342,232 @@
   "switchLanguage": {
     "aria-selector": "Language Selector",
     "aria-options": "Language Options"
+  },
+  "accessibilityProject": {
+    "meta": {
+      "title": "Web accessibility audit tool | Alejandro Poveda",
+      "description": "Case study: a local tool that audits WCAG accessibility with Playwright and axe-core, keeps a history, compares scans, generates PDF reports and combines AI-assisted review with human validation."
+    },
+    "back": "Back to projects",
+    "hero": {
+      "badge": "Case study · Local tool",
+      "title": "Accessibility audits",
+      "subtitle": "A tool to <strong>audit the WCAG accessibility</strong> of any website: it scans, keeps a history, compares and generates the report, then guides the manual review that no automated tool can do on its own.",
+      "stats": [
+        {
+          "value": "86",
+          "label": "WCAG 2.2 criteria catalogued"
+        },
+        {
+          "value": "3",
+          "label": "layers: axe, AI and a person"
+        },
+        {
+          "value": "3",
+          "label": "browsers: Chromium, Firefox and WebKit"
+        },
+        {
+          "value": "0.3%",
+          "label": "of the original size in the AI export"
+        }
+      ],
+      "CTAs": [
+        {
+          "icon": "download",
+          "label": "See sample report",
+          "href": "/pdf/informe-accesibilidad-ejemplo.pdf",
+          "target": "_blank"
+        }
+      ]
+    },
+    "problem": {
+      "title": "The problem",
+      "paragraphs": [
+        "Since <strong>Law 11/2023</strong>, many websites in Spain must meet <strong>WCAG 2.1 AA</strong> (EN 301 549). Browser extensions tell you what fails on one page, at one moment and one screen size, but they are not enough for real audit work: they don't store anything, don't compare, don't separate what is required from what is recommended and don't produce a report you can hand over.",
+        "On top of that, automated rules only catch <strong>30% to 40%</strong> of the issues. The rest (focus order, meaningful alt text, screen readers…) has to be reviewed by a person. I wanted a tool that covers the whole process, not just the first step."
+      ]
+    },
+    "features": {
+      "title": "What it does",
+      "items": [
+        {
+          "title": "Configurable <span>audits</span>",
+          "description": "Several URLs at once, at one or more screen sizes (desktop and mobile in the same audit), with the browser and WCAG standards you choose. You can analyse the whole page or just one section (header, footer, a CSS selector) and exclude third-party content such as the cookie banner. Scans run <strong>in the background</strong>: you can close the tab and come back later.",
+          "image": "/projects/accessibility/nueva.webp",
+          "alt": "New audit form with URLs, section to analyse, WCAG standards and screen sizes",
+          "width": 1600,
+          "height": 1413
+        },
+        {
+          "title": "Legal compliance, <span>apart</span> from improvements",
+          "description": "Each audit separates <strong>legal compliance</strong> (WCAG A and AA, what the law requires) from improvements (AAA and best practices), so a 92% score never hides whether the site complies. Here, my own websites: 100% legal across 8 pages and 2 screen sizes.",
+          "image": "/projects/accessibility/auditoria.webp",
+          "alt": "Audit detail of the portfolio with 100 for legal compliance and 92 for improvements",
+          "width": 1600,
+          "height": 1333
+        },
+        {
+          "title": "Per-page <span>detail</span>",
+          "description": "For each page: violations with their severity, the affected DOM elements and a link to the docs, what axe couldn't decide on its own, how the URL evolves over time and a <strong>comparison with the previous scan</strong>: what got fixed and what is new.",
+          "image": "/projects/accessibility/pagina.webp",
+          "alt": "Detail of the portfolio home page with improvements, pending manual review and an evolution chart",
+          "width": 1600,
+          "height": 1413
+        },
+        {
+          "title": "Guided <span>manual</span> review",
+          "description": "On request, the scan collects <strong>evidence</strong>: screenshots, reflow at 320 px, 200% zoom, text spacing and the full keyboard tab sequence. It is used to review the 51 page-level criteria, and the tool proposes on its own the ones that don't apply (no video, no forms…).",
+          "image": "/projects/accessibility/revision.webp",
+          "alt": "Manual review screen with the status of each criterion and evidence screenshots of the portfolio",
+          "width": 1600,
+          "height": 1467
+        },
+        {
+          "title": "History per <span>URL</span>",
+          "description": "Each combination of URL, section and screen size is its own series, so you can see whether a site gets better or worse between deployments without mixing mobile and desktop.",
+          "image": "/projects/accessibility/historico.webp",
+          "alt": "Scan history per URL with a violations chart",
+          "width": 1600,
+          "height": 1013
+        },
+        {
+          "title": "<span>PDF</span> report",
+          "description": "One report per audit, following the structure of the Spanish <strong>Web Accessibility Observatory</strong> reports: sample, summary, criterion-by-page matrix and grouped issues, because a header bug repeats on every page and is fixed only once.",
+          "image": "/projects/accessibility/informe.webp",
+          "alt": "Three pages of the PDF report: cover, results summary and criterion-by-page matrix",
+          "width": 1600,
+          "height": 757
+        }
+      ]
+    },
+    "layers": {
+      "title": "Three layers",
+      "intro": "Automation alone isn't enough, and reviewing everything by hand doesn't scale. So the tool splits the work into three layers, and each one can only do its own job:",
+      "items": [
+        {
+          "step": "1",
+          "title": "Automated detection",
+          "who": "axe-core + Playwright",
+          "description": "Scans, keeps the history and flags what definitely fails."
+        },
+        {
+          "step": "2",
+          "title": "Assisted review",
+          "who": "AI via MCP",
+          "description": "An MCP server lets Claude review pending criteria using the evidence and <strong>propose</strong> results. It can't validate anything."
+        },
+        {
+          "step": "3",
+          "title": "Validation and sign-off",
+          "who": "A person",
+          "description": "Tests with screen readers, validates or amends each proposal and <strong>signs off</strong> the site. Exports to EARL for the W3C WCAG-EM Report Tool."
+        }
+      ]
+    },
+    "realTest": {
+      "title": "Real test",
+      "intro": "Before showing it, I ran the tool on <strong>my own portfolio</strong>, going through the whole process: scan, AI-assisted review of the 86 criteria, and validation and sign-off by me. The automated scan gave <strong>100% legal compliance</strong>. The full review found <strong>6 failures</strong>.",
+      "stats": [
+        {
+          "value": "25",
+          "label": "A/AA criteria passed"
+        },
+        {
+          "value": "6",
+          "label": "failed"
+        },
+        {
+          "value": "18",
+          "label": "not applicable"
+        },
+        {
+          "value": "Partial",
+          "label": "signed conformance"
+        }
+      ],
+      "findingsTitle": "What axe didn't catch",
+      "findings": [
+        "<strong>1.1.1</strong> · 13 SVG icons inside links are announced as unnamed images.",
+        "<strong>1.4.3</strong> · Two technology tags only reach 4.4:1 contrast over the background texture.",
+        "<strong>1.4.10</strong> · At 320 px the rotated title is clipped and reads «Soy Alejandr».",
+        "<strong>2.5.3</strong> · The language switcher shows «ES» but is announced as «Language Selector».",
+        "<strong>3.1.2</strong> · The mobile menu button is labelled «Toggle menu», in English on a Spanish page.",
+        "<strong>4.1.2</strong> · The language switcher claims to be a menu but can't be operated with the arrow keys like one."
+      ],
+      "images": [
+        {
+          "image": "/projects/accessibility/firma.webp",
+          "alt": "Sign-off of the portfolio evaluation: partially conformant, 25 criteria passed, 6 failed and 18 not applicable",
+          "width": 1600,
+          "height": 1147
+        },
+        {
+          "image": "/projects/accessibility/informe-firmado.webp",
+          "alt": "Three pages of the signed report: results per criterion, failure details and the signed statement",
+          "width": 1600,
+          "height": 757
+        }
+      ],
+      "CTAs": [
+        {
+          "icon": "download",
+          "label": "See signed report",
+          "href": "/pdf/informe-accesibilidad-firmado.pdf",
+          "target": "_blank"
+        }
+      ]
+    },
+    "decisions": {
+      "title": "Technical decisions",
+      "items": [
+        {
+          "title": "SQLite + files on disk",
+          "description": "Metadata and counters live in SQLite; the axe JSON and the PDF live on disk. The <code>passes</code> array of a single page can weigh several MB and doesn't belong in the database."
+        },
+        {
+          "title": "Background scanning",
+          "description": "Creating an audit returns <strong>202</strong> right away. A queue and a browser pool do the work while the UI shows progress."
+        },
+        {
+          "title": "AI-ready export",
+          "description": "91% of the axe JSON is passing rules. The compact export keeps only what is actionable and groups repeated failures across pages: from <strong>598 KB to 1.7 KB</strong>."
+        },
+        {
+          "title": "AI proposes, a person decides",
+          "description": "The MCP server exposes no validation tool, on purpose. Every finding starts as <em>proposed</em> and only a person can validate, reject or amend it."
+        },
+        {
+          "title": "Template baselines",
+          "description": "When several pages share a template, you review one and the others inherit the findings for regions that are structurally identical, comparing the stored DOM."
+        },
+        {
+          "title": "Frozen sign-off",
+          "description": "What gets signed is stored with its <strong>SHA-256</strong> hash. If someone later changes a finding, the sign-off stays the same but warns that it no longer matches."
+        }
+      ]
+    },
+    "stack": {
+      "title": "Stack",
+      "items": [
+        "typescript",
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "nodejs",
+        "express",
+        "playwright",
+        "sqlite",
+        "mcp",
+        "docker"
+      ]
+    },
+    "local": {
+      "title": "Why local?",
+      "paragraphs": [
+        "It's a working tool, not a product: it runs headless browsers against real websites, stores screenshots and full DOMs, and the reviewer has to be able to test with their own screen reader. Running it locally or on an internal server is the natural fit.",
+        "It starts with Docker in a single command, and the API is documented so it can be plugged into other workflows, such as CI."
+      ],
+      "command": "make up"
+    }
   }
 }

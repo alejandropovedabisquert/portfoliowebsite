@@ -84,8 +84,30 @@
       "title": "Proyectos",
       "featured": [
         {
+          "title": "Auditoría de accesibilidad",
+          "inDevelopment": false,
+          "description": "Herramienta local para auditar la accesibilidad WCAG: escaneo con Playwright y axe-core, histórico, comparación, informes PDF y revisión manual asistida por IA.",
+          "image": "/projects/featured/accessibility.webp",
+          "CTAs": [
+            {
+              "icon": "arrowRight",
+              "label": "Ver caso de estudio",
+              "href": "/proyectos/accesibilidad",
+              "target": "_self"
+            }
+          ],
+          "stack": [
+            "nextjs",
+            "typescript",
+            "playwright",
+            "express",
+            "sqlite",
+            "docker"
+          ]
+        },
+        {
           "title": "Heart of Fantasy",
-          "inDevelopment": "En Desarrollo",
+          "inDevelopment": false,
           "description": "Pagina web multiidioma de un MMORPG de supervivencia con permadeath y un mundo generado proceduralmente.",
           "image": "/projects/featured/heart-of-fantasy.webp",
           "CTAs": [
@@ -320,5 +342,232 @@
   "switchLanguage": {
     "aria-selector": "Selector de idioma",
     "aria-options": "Opciones de idioma"
+  },
+  "accessibilityProject": {
+    "meta": {
+      "title": "Herramienta de auditoría de accesibilidad web | Alejandro Poveda",
+      "description": "Caso de estudio: herramienta local que audita la accesibilidad WCAG con Playwright y axe-core, guarda el histórico, compara escaneos, genera informes PDF y combina revisión con IA y validación humana."
+    },
+    "back": "Volver a proyectos",
+    "hero": {
+      "badge": "Caso de estudio · Herramienta local",
+      "title": "Auditoría de accesibilidad",
+      "subtitle": "Una herramienta para <strong>auditar la accesibilidad WCAG</strong> de cualquier web: escanea, guarda el histórico, compara y genera el informe, y luego guía la revisión manual que ninguna herramienta automática puede hacer sola.",
+      "stats": [
+        {
+          "value": "86",
+          "label": "criterios WCAG 2.2 catalogados"
+        },
+        {
+          "value": "3",
+          "label": "capas: axe, IA y persona"
+        },
+        {
+          "value": "3",
+          "label": "navegadores: Chromium, Firefox y WebKit"
+        },
+        {
+          "value": "0,3 %",
+          "label": "del tamaño original en el export para IA"
+        }
+      ],
+      "CTAs": [
+        {
+          "icon": "download",
+          "label": "Ver informe de ejemplo",
+          "href": "/pdf/informe-accesibilidad-ejemplo.pdf",
+          "target": "_blank"
+        }
+      ]
+    },
+    "problem": {
+      "title": "El problema",
+      "paragraphs": [
+        "Desde la <strong>Ley 11/2023</strong>, muchas webs en España tienen que cumplir <strong>WCAG 2.1 AA</strong> (EN 301 549). Las extensiones del navegador te dicen qué falla en una página, en un momento y en una resolución, pero no sirven para un trabajo de auditoría real: no guardan nada, no comparan, no separan lo exigible de lo recomendable y no generan un informe que puedas entregar.",
+        "Además, las reglas automáticas solo detectan entre un <strong>30 % y un 40 %</strong> de los problemas. El resto (orden del foco, textos alternativos con sentido, lectores de pantalla…) lo tiene que revisar una persona. Quería una herramienta que cubriera todo el proceso, no solo el primer paso."
+      ]
+    },
+    "features": {
+      "title": "Qué hace",
+      "items": [
+        {
+          "title": "Auditorías <span>configurables</span>",
+          "description": "Varias URLs a la vez, en una o varias resoluciones (escritorio y móvil en la misma auditoría), con el navegador y las normas WCAG que elijas. Se puede analizar la página entera o solo una sección (cabecera, pie, un selector CSS) y excluir contenido de terceros, como el banner de cookies. El escaneo corre <strong>en segundo plano</strong>: puedes cerrar la pestaña y volver luego.",
+          "image": "/projects/accessibility/nueva.webp",
+          "alt": "Formulario de nueva auditoría con URLs, sección a analizar, normas WCAG y resoluciones",
+          "width": 1600,
+          "height": 1413
+        },
+        {
+          "title": "Lo legal, <span>separado</span> de las mejoras",
+          "description": "Cada auditoría separa el <strong>cumplimiento legal</strong> (WCAG A y AA, lo que exige la ley) de las mejoras (AAA y buenas prácticas). Así un 92 % no esconde si la web cumple o no. Aquí, mis propias webs: 100 % legal en 8 páginas y 2 resoluciones.",
+          "image": "/projects/accessibility/auditoria.webp",
+          "alt": "Detalle de una auditoría del portfolio con 100 de cumplimiento legal y 92 en mejoras",
+          "width": 1600,
+          "height": 1333
+        },
+        {
+          "title": "Detalle por <span>página</span>",
+          "description": "Por página, los incumplimientos con su severidad, los elementos del DOM afectados y el enlace a la documentación, lo que axe no ha podido decidir solo, la evolución de esa URL en el tiempo y la <strong>comparación con el escaneo anterior</strong>: qué se ha resuelto y qué es nuevo.",
+          "image": "/projects/accessibility/pagina.webp",
+          "alt": "Detalle de la página de inicio del portfolio con mejoras, revisión manual pendiente y gráfico de evolución",
+          "width": 1600,
+          "height": 1413
+        },
+        {
+          "title": "Revisión <span>manual</span> guiada",
+          "description": "Si se pide, el escaneo recoge <strong>evidencia</strong>: capturas, reflujo a 320 px, zoom al 200 %, espaciado de texto y el recorrido completo con el tabulador. Con ella se revisan los 51 criterios de página, y la herramienta propone sola los que no aplican (sin vídeo, sin formularios…).",
+          "image": "/projects/accessibility/revision.webp",
+          "alt": "Pantalla de revisión manual con el estado de los criterios y las capturas de evidencia del portfolio",
+          "width": 1600,
+          "height": 1467
+        },
+        {
+          "title": "Histórico por <span>URL</span>",
+          "description": "Cada combinación de URL, sección y resolución es una serie propia, para ver si una web mejora o empeora entre despliegues sin mezclar el móvil con el escritorio.",
+          "image": "/projects/accessibility/historico.webp",
+          "alt": "Histórico de escaneos por URL con gráfico de incumplimientos",
+          "width": 1600,
+          "height": 1013
+        },
+        {
+          "title": "Informe <span>PDF</span>",
+          "description": "Un informe por auditoría con la estructura de los informes del <strong>Observatorio de Accesibilidad Web</strong>: muestra, resumen, matriz de criterio por página e incidencias agrupadas, porque un fallo de la cabecera se repite en todas las páginas y se arregla una sola vez.",
+          "image": "/projects/accessibility/informe.webp",
+          "alt": "Tres páginas del informe PDF: portada, resumen de resultados y matriz de criterios por página",
+          "width": 1600,
+          "height": 757
+        }
+      ]
+    },
+    "layers": {
+      "title": "Tres capas",
+      "intro": "Lo automático no basta y revisar todo a mano no escala. Por eso la herramienta reparte el trabajo en tres capas, y cada una solo puede hacer lo suyo:",
+      "items": [
+        {
+          "step": "1",
+          "title": "Detección automática",
+          "who": "axe-core + Playwright",
+          "description": "Escanea, guarda el histórico y marca lo que es seguro que falla."
+        },
+        {
+          "step": "2",
+          "title": "Revisión asistida",
+          "who": "IA vía MCP",
+          "description": "Un servidor MCP deja a Claude revisar los criterios pendientes con la evidencia y <strong>proponer</strong> resultados. No puede validar nada."
+        },
+        {
+          "step": "3",
+          "title": "Validación y firma",
+          "who": "Una persona",
+          "description": "Prueba con lectores de pantalla, valida o corrige cada propuesta y <strong>firma</strong> la web. Exporta a EARL para el WCAG-EM Report Tool del W3C."
+        }
+      ]
+    },
+    "realTest": {
+      "title": "Prueba real",
+      "intro": "Antes de enseñarla, pasé la herramienta por <strong>mi propio portfolio</strong>, haciendo el proceso completo: escaneo, revisión asistida por IA de los 86 criterios y validación y firma por mi parte. El escaneo automático daba un <strong>100 % de cumplimiento legal</strong>. La revisión completa encontró <strong>6 fallos</strong>.",
+      "stats": [
+        {
+          "value": "25",
+          "label": "criterios A/AA que cumplen"
+        },
+        {
+          "value": "6",
+          "label": "que no cumplen"
+        },
+        {
+          "value": "18",
+          "label": "que no aplican"
+        },
+        {
+          "value": "Parcial",
+          "label": "conformidad firmada"
+        }
+      ],
+      "findingsTitle": "Lo que axe no vio",
+      "findings": [
+        "<strong>1.1.1</strong> · 13 iconos SVG dentro de enlaces se anuncian como imágenes sin nombre.",
+        "<strong>1.4.3</strong> · Dos etiquetas de tecnología se quedan en 4,4:1 de contraste sobre la textura de fondo.",
+        "<strong>1.4.10</strong> · A 320 px, el título girado se recorta y se lee «Soy Alejandr».",
+        "<strong>2.5.3</strong> · El selector de idioma muestra «ES» pero se anuncia como «Selector de idioma».",
+        "<strong>3.1.2</strong> · El botón del menú móvil se llama «Toggle menu», en inglés en una página en español.",
+        "<strong>4.1.2</strong> · El selector de idioma dice ser un menú, pero no se maneja con las flechas como uno."
+      ],
+      "images": [
+        {
+          "image": "/projects/accessibility/firma.webp",
+          "alt": "Firma de la evaluación del portfolio: parcialmente conforme, 25 criterios cumplen, 6 no cumplen y 18 no aplican",
+          "width": 1600,
+          "height": 1147
+        },
+        {
+          "image": "/projects/accessibility/informe-firmado.webp",
+          "alt": "Tres páginas del informe firmado: resultado por criterio, detalle de los incumplimientos y declaración con la firma",
+          "width": 1600,
+          "height": 757
+        }
+      ],
+      "CTAs": [
+        {
+          "icon": "download",
+          "label": "Ver informe firmado",
+          "href": "/pdf/informe-accesibilidad-firmado.pdf",
+          "target": "_blank"
+        }
+      ]
+    },
+    "decisions": {
+      "title": "Decisiones técnicas",
+      "items": [
+        {
+          "title": "SQLite + ficheros en disco",
+          "description": "Los metadatos y contadores van en SQLite; el JSON de axe y el PDF, en disco. El array <code>passes</code> de una sola página puede pesar varios MB y no pinta nada en la base de datos."
+        },
+        {
+          "title": "Escaneo en segundo plano",
+          "description": "Crear una auditoría responde <strong>202</strong> al instante. Una cola y un pool de navegadores hacen el trabajo, y la interfaz va mostrando el progreso."
+        },
+        {
+          "title": "Export pensado para IA",
+          "description": "El 91 % del JSON de axe son reglas que pasan. El export compacto deja solo lo accionable y agrupa los fallos repetidos entre páginas: de <strong>598 KB a 1,7 KB</strong>."
+        },
+        {
+          "title": "La IA propone, la persona decide",
+          "description": "El MCP no expone ninguna herramienta para validar, a propósito. Todo hallazgo nace <em>propuesto</em> y solo una persona puede validarlo, rechazarlo o corregirlo."
+        },
+        {
+          "title": "Líneas base por plantilla",
+          "description": "Si varias páginas comparten plantilla, se revisa una y las demás heredan los hallazgos de las zonas que son estructuralmente iguales, comparando el DOM guardado."
+        },
+        {
+          "title": "Firma congelada",
+          "description": "Lo firmado se guarda con su huella <strong>SHA-256</strong>. Si después alguien cambia un hallazgo, la firma no cambia, pero avisa de que ya no coincide."
+        }
+      ]
+    },
+    "stack": {
+      "title": "Stack",
+      "items": [
+        "typescript",
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "nodejs",
+        "express",
+        "playwright",
+        "sqlite",
+        "mcp",
+        "docker"
+      ]
+    },
+    "local": {
+      "title": "¿Por qué en local?",
+      "paragraphs": [
+        "Es una herramienta de trabajo, no un producto: lanza navegadores headless contra webs reales, guarda capturas y DOMs completos, y el que revisa tiene que poder probar con su propio lector de pantalla. Tenerla en local o en un servidor interno es lo natural.",
+        "Se arranca con Docker en un solo comando, y la API está documentada para integrarla en otros flujos, por ejemplo en CI."
+      ],
+      "command": "make up"
+    }
   }
 }
