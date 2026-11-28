@@ -1,13 +1,13 @@
 {
   "portfolio": {
     "meta": {
-      "title": "Portafolio de Alejandro Poveda - Desarrollador y Programador Web con más de 3 años de experiencia",
-      "description": "Contrata a Alejandro Poveda. Desarrollador Web. Especializado en crear webs diferentes y accesibles."
+      "title": "Alejandro Poveda - Frontend Developer especializado en React, Next.js y TypeScript",
+      "description": "Portfolio de Alejandro Poveda, Frontend Developer con más de 3 años de experiencia en Valencia. Especializado en React, Next.js, TypeScript y accesibilidad web (WCAG)."
     },
     "presentation": {
       "title": "Soy Alejandro",
       "job": "Desarrollador <span>Frontend</span>",
-      "description": "<strong>+3 años de experiencia</strong> desde Valencia, España 🇪🇸. Me especializo en transformar ideas en aplicaciones web <strong>diferentes</strong> y <strong>accesibles</strong> para todos.",
+      "description": "<strong>+3 años de experiencia</strong> desde Valencia, España 🇪🇸. Especializado en <strong>React</strong>, <strong>Next.js</strong> y <strong>TypeScript</strong>, transformo ideas en aplicaciones web <strong>escalables</strong> y <strong>accesibles</strong> para todos. Actualmente <strong>abierto a nuevas oportunidades</strong>.",
       "CTAs": [
         {
           "label": "Contáctame",
@@ -41,10 +41,17 @@
         {
           "logo": "/experience/avantio.webp",
           "logoAlt": "Logo de Avantio",
-          "position": "Programador Web",
+          "position": "Frontend Developer",
           "company": "Avantio",
           "duration": "Mayo 2023 - Noviembre 2026",
-          "description": "<strong>Desarrollo de plataformas web optimizadas</strong> para el sector turístico con foco en <strong>conversión</strong> y <strong>experiencia de usuario</strong>. <strong>Creación de extensión Chrome</strong> para <strong>automatización de procesos</strong>, reduciendo tiempos de resolución de incidencias para equipos de Project Managers. <strong>Mantenimiento proactivo del framework interno</strong> y aplicación de <strong>estándares de accesibilidad</strong>, garantizando <strong>calidad técnica</strong> y <strong>operatividad continua</strong>.",
+          "description": [
+            "Mantuve el framework interno utilizado por <strong>más de 800 proyectos</strong> y resolví <strong>más de 500 incidencias</strong>, asegurando la estabilidad de las aplicaciones.",
+            "Entregué <strong>más de 50 sitios web y páginas corporativas</strong> para empresas del sector del alquiler vacacional.",
+            "Integré <strong>IA generativa</strong> en el flujo de desarrollo, reduciendo tiempos de entrega de días o semanas a <strong>horas</strong>.",
+            "Diseñé y desarrollé una <strong>extensión de Chrome</strong> para el equipo de Project Management que automatiza la recopilación de datos y agiliza el análisis de incidencias.",
+            "Apliqué criterios de <strong>accesibilidad web (WCAG)</strong> y buenas prácticas para mejorar la accesibilidad y el rendimiento de las aplicaciones.",
+            "Colaboré con equipos multidisciplinares bajo <strong>Scrum</strong>, en la planificación, desarrollo y entrega continua de funcionalidades."
+          ],
           "stack": [
             "javascript",
             "html",
@@ -55,10 +62,15 @@
         {
           "logo": "/experience/digitalvalue.webp",
           "logoAlt": "Logo de Digital Value",
-          "position": "Programador Web Junior",
-          "company": "Digital Value",
+          "position": "Junior Frontend Developer",
+          "company": "Digital Value S.L.",
           "duration": "Marzo 2021 - Mayo 2023",
-          "description": "<strong>Webmaster especializado en Drupal</strong>, responsable de la <strong>gestión y mantenimiento de portales institucionales</strong> de ayuntamientos en la <strong>Comunidad Valenciana</strong> y otras regiones. <strong>Análisis e implementación de mejoras de accesibilidad web</strong> conforme a normativas, optimizando la <strong>usabilidad para usuarios con discapacidad</strong>. <strong>Atención técnica directa a clientes institucionales</strong>, garantizando <strong>resolución efectiva de incidencias</strong> y <strong>alta satisfacción</strong> en los proyectos.",
+          "description": [
+            "Administré sitios web en <strong>Drupal</strong> de <strong>portales institucionales</strong> de ayuntamientos de la Comunidad Valenciana y otras regiones.",
+            "Audité e implementé mejoras de <strong>accesibilidad web (WCAG)</strong>, optimizando la usabilidad para personas con discapacidad.",
+            "Ofrecí <strong>atención técnica directa a clientes institucionales</strong>, analizando y resolviendo incidencias para asegurar la continuidad de los portales.",
+            "Gestioné y publiqué contenidos para garantizar la operatividad de los portales."
+          ],
           "stack": [
             "javascript",
             "html",
@@ -223,13 +235,14 @@
       "imgage": "/about/me.webp",
       "imageAlt": "Foto de la moto de Alejandro Poveda",
       "description": [
-        "<strong>Desarrollador frontend</strong> con varios años de experiencia construyendo interfaces web <strong>modernas, accesibles y visualmente cuidadas</strong>. Mi trabajo se centra principalmente en <strong>JavaScript y TypeScript</strong>, con especialización en <strong>React y Next.js</strong>, tecnologías con las que busco crear productos <strong>sólidos, mantenibles y con una gran experiencia de usuario</strong>.",
-        "Me gusta combinar <strong>funcionalidad y diseño</strong> para desarrollar soluciones que no solo funcionen bien, sino que también transmitan personalidad."
+        "<strong>Frontend Developer</strong> con <strong>más de 3 años de experiencia</strong> en desarrollo web. Me especializo en <strong>React, Next.js y TypeScript</strong>, con experiencia profesional en el desarrollo y mantenimiento de aplicaciones web, <strong>accesibilidad (WCAG)</strong> y resolución de incidencias.",
+        "Me interesa seguir creciendo como desarrollador Frontend y aplicar tecnologías modernas para crear soluciones <strong>escalables, accesibles y orientadas a la experiencia de usuario</strong>. Me gusta combinar <strong>funcionalidad y diseño</strong> para que lo que construyo no solo funcione bien, sino que también transmita personalidad.",
+        "Me formé con el <strong>Grado Superior en Desarrollo de Aplicaciones Web (DAW)</strong> y el <strong>Grado Medio en Sistemas Microinformáticos y Redes (SMR)</strong>."
       ]
     },
     "contact": {
       "title": "Contacta conmigo",
-      "description": "¿Interesado en trabajar juntos? ¡Conectemos! Puedes enviarme un correo electrónico, revisar mi código en GitHub o conectarte conmigo en LinkedIn. También puedes descargar mi CV para obtener más información sobre mi experiencia y habilidades.",
+      "description": "¿Te interesa trabajar juntos? Actualmente estoy <strong>abierto a nuevas oportunidades</strong> como <strong>Frontend Developer</strong>. Escríbeme y te responderé <strong>lo antes posible</strong>.",
       "contactMethods": [
         {
           "icon": "mail",

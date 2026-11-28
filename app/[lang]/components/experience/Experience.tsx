@@ -39,7 +39,7 @@ export default function Experience({
                   className="top-8 w-24 mx-auto my-0 object-contain bg-background relative z-10"
                 />
               </div>
-              <div className="col-span-10 md:col-span-11 flex flex-col md:flex-row md:mb-10">
+              <div className="col-span-10 md:col-span-11 flex flex-col md:flex-row mb-10">
                 <div className="w-full md:w-[40%] mt-8">
                   <h3 className="text-2xl font-semibold relative w-fit">
                     <span>{job.position}</span>
@@ -57,7 +57,15 @@ export default function Experience({
                   </div> */}
                 </div>
                 <div className="w-full md:w-[60%] md:mt-8">
-                  <p className="mt-2 text-lg" dangerouslySetInnerHTML={{ __html: job.description }}/>
+                  <ul className="mt-2 flex flex-col gap-3">
+                    {job.description.map((item, i) => (
+                      <li
+                        key={i}
+                        className="relative pl-6 text-lg leading-relaxed before:content-[''] before:absolute before:left-0 before:top-[0.6em] before:w-2.5 before:h-2.5 before:bg-accent before:border before:border-primary"
+                        dangerouslySetInnerHTML={{ __html: item }}
+                      />
+                    ))}
+                  </ul>
                 </div>
               </div>
             </li>

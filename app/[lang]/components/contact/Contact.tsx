@@ -26,9 +26,10 @@ export default function Contact({
                 />
             </div>
             <div className="mt-18 sm:mt-24">
-                <p className="text-lg">
-                    {dict.description}
-                </p>
+                <p
+                    className="text-lg"
+                    dangerouslySetInnerHTML={{ __html: dict.description }}
+                />
                 <div className="grid grid-cols-1 sm:grid-cols-2 main:grid-cols-4 gap-4 mt-8 w-full justify-center">
                     {dict.contactMethods.map((method, idx) => (
                         <a
