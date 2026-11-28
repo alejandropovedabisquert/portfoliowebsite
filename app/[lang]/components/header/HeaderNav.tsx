@@ -14,7 +14,6 @@ export default function HeaderNav({
   const scrollToElement = (
     e: React.MouseEvent<HTMLAnchorElement, MouseEvent>
   ) => {
-    e.preventDefault();
     const href = e.currentTarget.getAttribute("href");
     const body = document.body;
 
@@ -26,14 +25,17 @@ export default function HeaderNav({
 
     const targetElement = document.getElementById(targetId);
 
+    // Si el ancla no está en esta página (p. ej. "/#proyectos" desde otra ruta),
+    // se deja que el enlace navegue con normalidad.
     if (targetElement) {
+      e.preventDefault();
       targetElement.scrollIntoView({
         behavior: "smooth",
         block: "start",
       });
-      body.style.removeProperty("overflow");
-      setIsMenuOpen(false);
     }
+    body.style.removeProperty("overflow");
+    setIsMenuOpen(false);
   };
 
   const toggleMenu = () => {

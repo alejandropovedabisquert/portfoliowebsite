@@ -15,14 +15,20 @@ export default function LocaleSwitcherCustom({
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  const currentLocale =
-    (pathname?.split("/")[1] as Locale) || i18n.defaultLocale;
+  // El idioma por defecto va sin prefijo (/proyectos/...), así que el primer
+  // segmento solo es el idioma si es uno de los locales conocidos.
+  const firstSegment = pathname?.split("/")[1] ?? "";
+  const hasPrefix = (i18n.locales as readonly string[]).includes(firstSegment);
+  const currentLocale = hasPrefix
+    ? (firstSegment as Locale)
+    : i18n.defaultLocale;
 
   const redirectedPathname = (locale: Locale) => {
-    if (!pathname) return `/${locale}`;
-    const segments = pathname.split("/");
-    segments[1] = locale;
-    return segments.join("/");
+    const segments = (pathname ?? "/").split("/");
+    if (hasPrefix) segments.splice(1, 1);
+    const rest = segments.join("/").replace(/\/$/, "");
+    if (locale === i18n.defaultLocale) return rest || "/";
+    return `/${locale}${rest}`;
   };
 
   const localeNames: Record<Locale, string> = {
