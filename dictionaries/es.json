@@ -94,6 +94,12 @@
               "label": "Ver caso de estudio",
               "href": "/proyectos/accesibilidad",
               "target": "_self"
+            },
+            {
+              "icon": "github",
+              "label": "Ver Código",
+              "href": "https://github.com/alejandropovedabisquert/accessibility",
+              "target": "_blank"
             }
           ],
           "stack": [
@@ -372,6 +378,12 @@
         }
       ],
       "CTAs": [
+        {
+          "icon": "github",
+          "label": "Ver Código",
+          "href": "https://github.com/alejandropovedabisquert/accessibility",
+          "target": "_blank"
+        },
         {
           "icon": "download",
           "label": "Ver informe de ejemplo",
