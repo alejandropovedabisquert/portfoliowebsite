@@ -192,7 +192,7 @@ export default async function AccessibilityProject({
 
       {/* Tres capas */}
       <div id="capas" className="relative py-8">
-        <SectionTitle text={t.layers.title} arrow="/experience/arrow.svg" />
+        <SectionTitle text={t.layers.title} arrow="/stack/arrow.svg" />
         <div className="mt-18 sm:mt-24">
           <p className="text-lg max-w-4xl">{t.layers.intro}</p>
           <ol className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
