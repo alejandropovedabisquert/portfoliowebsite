@@ -1,7 +1,7 @@
 import { getDictionary } from "@/getDictionaries";
 import TitleCustom from "../common/title/TitleCustom";
 import Image from "next/image";
-import { StackMap, type StackKey } from "./stack.config";
+import StackCard from "./StackCard";
 
 export default function Stack({
   dict,
@@ -31,39 +31,9 @@ export default function Stack({
             <div key={idx} className="flex flex-col mt-4">
               <h3 className="text-2xl font-bold mb-4">{category.name}</h3>
               <ul className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 grid-wrap gap-4">
-                {category.technologies.map((tech, idx) => {
-                  const stackInfo = StackMap[tech.name as StackKey];
-                  if (!stackInfo) {
-                    return (
-                      <li
-                        key={idx}
-                        className="flex flex-col items-center w-1/2"
-                      >
-                        <span className="text-center font-semibold text-lg">
-                          {tech.name}
-                        </span>
-                      </li>
-                    );
-                  }
-
-                  return (
-                    <li
-                      key={idx}
-                      className="flex flex-col items-center gap-2 relative border-4 border-primary p-2 transition-all duration-300 bg-accent/10 hover:border-accent hover:rounded hover:bg-primary/10 hover:scale-105"
-                    >
-                      <Image
-                        src={stackInfo.icon}
-                        alt={stackInfo.name}
-                        width={50}
-                        height={50}
-                        className="w-10 h-10 object-contain"
-                      />
-                      <span className="text-center font-semibold text-base">
-                        {stackInfo.name}
-                      </span>
-                    </li>
-                  );
-                })}
+                {category.technologies.map((tech, idx) => (
+                  <StackCard key={idx} tech={tech.name} />
+                ))}
               </ul>
             </div>
           ))}

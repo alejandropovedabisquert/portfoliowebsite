@@ -7,8 +7,7 @@ import { SITE_URL, localeUrl, ogLocale } from "@/seo-config";
 import PageFrame from "../../components/layout/PageFrame";
 import TitleCustom from "../../components/common/title/TitleCustom";
 import CTACustom from "../../components/common/cta/CTACustom";
-import TagCustom from "../../components/common/tag/TagCustom";
-import { TagKey } from "../../components/common/tag/tags.config";
+import StackCard from "../../components/stack/StackCard";
 import { IconKey } from "../../components/common/icon/icon.config";
 
 const ROUTE = "/proyectos/accesibilidad";
@@ -301,11 +300,9 @@ export default async function AccessibilityProject({
       {/* Stack */}
       <div id="tecnologias" className="relative py-8">
         <SectionTitle text={t.stack.title} arrow="/about/arrow.svg" />
-        <ul className="mt-18 sm:mt-24 flex flex-wrap gap-2">
-          {t.stack.items.map((tag, idx) => (
-            <li key={idx}>
-              <TagCustom tag={tag as TagKey} />
-            </li>
+        <ul className="mt-18 sm:mt-24 grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-4">
+          {t.stack.items.map((tech, idx) => (
+            <StackCard key={idx} tech={tech} />
           ))}
         </ul>
       </div>

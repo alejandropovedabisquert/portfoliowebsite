@@ -71,6 +71,22 @@ export const StackMap = {
     name: "Node.js",
     icon: "/stack/icons/nodejs.webp",
   },
+  express: {
+    name: "Express",
+    icon: "/stack/icons/express.webp",
+  },
+  playwright: {
+    name: "Playwright",
+    icon: "/stack/icons/playwright.webp",
+  },
+  sqlite: {
+    name: "SQLite",
+    icon: "/stack/icons/sqlite.webp",
+  },
+  mcp: {
+    name: "MCP",
+    icon: "/stack/icons/mcp.webp",
+  },
 } as const;
 
 export type StackKey = keyof typeof StackMap;
