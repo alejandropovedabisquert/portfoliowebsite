@@ -45,18 +45,19 @@
           "company": "Avantio",
           "duration": "Mayo 2023 - Noviembre 2026",
           "description": [
-            "Mantuve el framework interno utilizado por <strong>más de 800 proyectos</strong> y resolví <strong>más de 500 incidencias</strong>, asegurando la estabilidad de las aplicaciones.",
+            "Mantuve el framework interno (JavaScript, PHP y SCSS) utilizado por <strong>más de 800 proyectos</strong> y resolví <strong>más de 500 incidencias</strong>, asegurando la estabilidad de las aplicaciones.",
             "Entregué <strong>más de 50 sitios web y páginas corporativas</strong> para empresas del sector del alquiler vacacional.",
+            "Diseñé y desarrollé una <strong>plataforma interna de auditoría de accesibilidad web con IA</strong> basada en WCAG 2.2, Playwright y axe-core: análisis multipágina y multidispositivo, histórico, comparación de incidencias, informes PDF y un flujo de validación humana y firma de conformidad.",
             "Integré <strong>IA generativa</strong> en el flujo de desarrollo, reduciendo tiempos de entrega de días o semanas a <strong>horas</strong>.",
             "Diseñé y desarrollé una <strong>extensión de Chrome</strong> para el equipo de Project Management que automatiza la recopilación de datos y agiliza el análisis de incidencias.",
-            "Apliqué criterios de <strong>accesibilidad web (WCAG)</strong> y buenas prácticas para mejorar la accesibilidad y el rendimiento de las aplicaciones.",
             "Colaboré con equipos multidisciplinares bajo <strong>Scrum</strong>, en la planificación, desarrollo y entrega continua de funcionalidades."
           ],
           "stack": [
             "javascript",
             "html",
             "sass",
-            "php"
+            "php",
+            "playwright"
           ]
         },
         {
@@ -66,10 +67,9 @@
           "company": "Digital Value S.L.",
           "duration": "Marzo 2021 - Mayo 2023",
           "description": [
-            "Administré sitios web en <strong>Drupal</strong> de <strong>portales institucionales</strong> de ayuntamientos de la Comunidad Valenciana y otras regiones.",
+            "Desarrollé y mantuve en <strong>Drupal</strong> <strong>portales institucionales</strong> de ayuntamientos de la Comunidad Valenciana y otras regiones, configurando el sitio y montando componentes, bloques y páginas desde el propio CMS.",
             "Audité e implementé mejoras de <strong>accesibilidad web (WCAG)</strong>, optimizando la usabilidad para personas con discapacidad.",
-            "Ofrecí <strong>atención técnica directa a clientes institucionales</strong>, analizando y resolviendo incidencias para asegurar la continuidad de los portales.",
-            "Gestioné y publiqué contenidos para garantizar la operatividad de los portales."
+            "Ofrecí <strong>atención técnica directa a clientes institucionales</strong>, analizando y resolviendo incidencias para asegurar la continuidad de los portales."
           ],
           "stack": [
             "javascript",
@@ -263,7 +263,7 @@
       "imgage": "/about/me.webp",
       "imageAlt": "Foto de la moto de Alejandro Poveda",
       "description": [
-        "<strong>Frontend Developer</strong> con <strong>más de 3 años de experiencia</strong> en desarrollo web. Me especializo en <strong>React, Next.js y TypeScript</strong>, con experiencia profesional en el desarrollo y mantenimiento de aplicaciones web, <strong>accesibilidad (WCAG)</strong> y resolución de incidencias.",
+        "<strong>Frontend Developer</strong> con <strong>más de 3 años de experiencia</strong>, desarrollando web desde 2021. Trabajo con JavaScript, <strong>TypeScript, React y Next.js</strong>, además de PHP y Node.js, con experiencia en el desarrollo y mantenimiento de sitios y aplicaciones web, <strong>accesibilidad (WCAG)</strong>, integración de <strong>IA</strong> en el flujo de desarrollo y resolución de incidencias.",
         "Me interesa seguir creciendo como desarrollador Frontend y aplicar tecnologías modernas para crear soluciones <strong>escalables, accesibles y orientadas a la experiencia de usuario</strong>. Me gusta combinar <strong>funcionalidad y diseño</strong> para que lo que construyo no solo funcione bien, sino que también transmita personalidad.",
         "Me formé con el <strong>Grado Superior en Desarrollo de Aplicaciones Web (DAW)</strong> y el <strong>Grado Medio en Sistemas Microinformáticos y Redes (SMR)</strong>."
       ]

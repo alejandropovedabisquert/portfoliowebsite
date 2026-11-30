@@ -45,18 +45,19 @@
           "company": "Avantio",
           "duration": "May 2023 - November 2026",
           "description": [
-            "Maintained the internal framework used by <strong>800+ projects</strong> and resolved <strong>500+ issues</strong>, ensuring application stability.",
+            "Maintained the internal framework (JavaScript, PHP and SCSS) used by <strong>800+ projects</strong> and resolved <strong>500+ issues</strong>, ensuring application stability.",
             "Delivered <strong>50+ websites and corporate pages</strong> for vacation rental companies.",
+            "Designed and built an internal <strong>AI-powered web accessibility audit platform</strong> based on WCAG 2.2, Playwright and axe-core: multi-page and multi-device scans, history, issue comparison, PDF reports and a human validation and conformance sign-off workflow.",
             "Integrated <strong>generative AI</strong> into the development workflow, cutting delivery times from days or weeks down to <strong>hours</strong>.",
             "Designed and built a <strong>Chrome extension</strong> for the Project Management team that automates data collection and speeds up issue analysis.",
-            "Applied <strong>web accessibility (WCAG)</strong> criteria and best practices to improve application accessibility and performance.",
             "Worked with cross-functional teams using <strong>Scrum</strong>, taking part in planning, development and continuous delivery of features."
           ],
           "stack": [
             "javascript",
             "html",
             "sass",
-            "php"
+            "php",
+            "playwright"
           ]
         },
         {
@@ -66,10 +67,9 @@
           "company": "Digital Value S.L.",
           "duration": "March 2021 - May 2023",
           "description": [
-            "Managed <strong>Drupal</strong> websites for <strong>institutional portals</strong> of city councils in the Valencian Community and other regions.",
+            "Built and maintained <strong>Drupal</strong> <strong>institutional portals</strong> for city councils in the Valencian Community and other regions, configuring the site and assembling components, blocks and pages from the CMS itself.",
             "Audited and implemented <strong>web accessibility (WCAG)</strong> improvements, enhancing usability for people with disabilities.",
-            "Provided <strong>direct technical support to institutional clients</strong>, analyzing and resolving issues to keep the portals running.",
-            "Managed and published content to keep the portals operational."
+            "Provided <strong>direct technical support to institutional clients</strong>, analyzing and resolving issues to keep the portals running."
           ],
           "stack": [
             "javascript",
@@ -263,7 +263,7 @@
       "imgage": "/about/me.webp",
       "imageAlt": "Photo of Alejandro Poveda's motorcycle",
       "description": [
-        "<strong>Frontend Developer</strong> with <strong>over 3 years of experience</strong> in web development. I specialize in <strong>React, Next.js and TypeScript</strong>, with professional experience building and maintaining web applications, <strong>accessibility (WCAG)</strong> and issue resolution.",
+        "<strong>Frontend Developer</strong> with <strong>over 3 years of experience</strong>, building for the web since 2021. I work with JavaScript, <strong>TypeScript, React and Next.js</strong>, as well as PHP and Node.js, with experience building and maintaining websites and web applications, <strong>accessibility (WCAG)</strong>, integrating <strong>AI</strong> into the development workflow and issue resolution.",
         "I'm keen to keep growing as a Frontend developer and to use modern technologies to build <strong>scalable, accessible and user-focused</strong> solutions. I enjoy combining <strong>functionality and design</strong> so that what I build not only works well, but also has personality.",
         "I hold a <strong>Higher Technical Degree in Web Application Development (DAW)</strong> and an <strong>Intermediate Technical Degree in Microcomputer Systems and Networks (SMR)</strong>."
       ]
