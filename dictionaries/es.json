@@ -104,8 +104,11 @@
           ],
           "stack": [
             "nextjs",
+            "react",
             "typescript",
+            "tailwindcss",
             "playwright",
+            "mcp",
             "express",
             "sqlite",
             "docker"
